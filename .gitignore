@@ -13,3 +13,7 @@ data/news.2012.en.shuffled-norm0-phrase0
 data/news.2012.en.shuffled-norm0-phrase1
 data/news.2012.en.shuffled-norm1-phrase1
 data/vectors-phrase.bin
+data/*.xml
+data/*.bz2
+data/wiki*
+data/enwiki*
